@@ -202,7 +202,6 @@ target_week_start,horizon,fips,county,state_abbr,rank,in_top50
 2026-06-29,4wk,24037,St. Mary's County,MD,486,False
 2026-06-29,4wk,16081,Teton County,ID,683,False
 2026-06-29,4wk,48381,Randall County,TX,568,False
-2026-06-29,4wk,56039,Teton County,WY,1047,False
 2026-06-29,4wk,42063,Indiana County,PA,1015,False
 2026-06-29,4wk,39007,Ashtabula County,OH,522,False
 2026-06-29,4wk,39083,Knox County,OH,741,False
@@ -212,7 +211,6 @@ target_week_start,horizon,fips,county,state_abbr,rank,in_top50
 2026-07-06,1wk,04013,Maricopa County,AZ,1,True
 2026-07-06,1wk,42011,Berks County,PA,3,True
 2026-07-06,1wk,06037,Los Angeles County,CA,4,True
-2026-07-06,1wk,56039,Teton County,WY,87,False
 2026-07-06,1wk,16081,Teton County,ID,345,False
 2026-07-06,4wk,04013,Maricopa County,AZ,1,True
 2026-07-06,4wk,42011,Berks County,PA,4,True
@@ -222,7 +220,6 @@ target_week_start,horizon,fips,county,state_abbr,rank,in_top50
 2026-07-06,4wk,04019,Pima County,AZ,30,True
 2026-07-06,4wk,42097,Northumberland County,PA,16,True
 2026-07-06,4wk,48201,Harris County,TX,21,True
-2026-07-06,4wk,56039,Teton County,WY,6,True
 2026-07-06,4wk,53011,Clark County,WA,136,False
 2026-07-06,4wk,48339,Montgomery County,TX,130,False
 2026-07-06,4wk,04025,Yavapai County,AZ,170,False
@@ -246,7 +243,6 @@ target_week_start,horizon,fips,county,state_abbr,rank,in_top50
 2026-07-06,4wk,54001,Barbour County,WV,2753,False
 2026-07-13,1wk,49049,Utah County,UT,2,True
 2026-07-13,1wk,04025,Yavapai County,AZ,203,False
-2026-07-13,1wk,56039,Teton County,WY,240,False
 2026-07-13,1wk,48381,Randall County,TX,450,False
 2026-07-13,1wk,24013,Carroll County,MD,466,False
 2026-07-13,1wk,39157,Tuscarawas County,OH,1351,False
@@ -263,7 +259,6 @@ target_week_start,horizon,fips,county,state_abbr,rank,in_top50
 2026-07-13,4wk,53011,Clark County,WA,117,False
 2026-07-13,4wk,24015,Cecil County,MD,154,False
 2026-07-13,4wk,04025,Yavapai County,AZ,143,False
-2026-07-13,4wk,56039,Teton County,WY,68,False
 2026-07-13,4wk,10001,Kent County,DE,207,False
 2026-07-13,4wk,06029,Kern County,CA,318,False
 2026-07-13,4wk,42027,Centre County,PA,260,False
@@ -1807,6 +1802,7 @@ target_week_start,horizon,fips,county,state_abbr,rank,in_top50
 2026-11-02,4wk,39053,Gallia County,OH,245,False
 2026-11-02,4wk,55011,Buffalo County,WI,571,False
 2026-11-02,4wk,39031,Coshocton County,OH,307,False
+2026-11-02,4wk,12099,Palm Beach County,FL,404,False
 2026-11-02,4wk,21101,Henderson County,KY,360,False
 2026-11-02,4wk,55035,Eau Claire County,WI,234,False
 2026-11-02,4wk,08123,Weld County,CO,615,False
@@ -1859,6 +1855,120 @@ target_week_start,horizon,fips,county,state_abbr,rank,in_top50
 2026-11-16,1wk,27065,Kanabec County,MN,364,False
 2026-11-16,1wk,29001,Adair County,MO,1072,False
 2026-11-16,1wk,21181,Nicholas County,KY,1341,False
+2026-11-16,4wk,55065,Lafayette County,WI,1,True
+2026-11-16,4wk,36099,Seneca County,NY,12,True
+2026-11-16,4wk,42087,Mifflin County,PA,9,True
+2026-11-16,4wk,42109,Snyder County,PA,4,True
+2026-11-16,4wk,36101,Steuben County,NY,11,True
+2026-11-16,4wk,21221,Trigg County,KY,5,True
+2026-11-16,4wk,42097,Northumberland County,PA,20,True
+2026-11-16,4wk,42055,Franklin County,PA,27,True
+2026-11-16,4wk,42081,Lycoming County,PA,25,True
+2026-11-16,4wk,42013,Blair County,PA,22,True
+2026-11-16,4wk,18033,DeKalb County,IN,13,True
+2026-11-16,4wk,36011,Cayuga County,NY,24,True
+2026-11-16,4wk,42075,Lebanon County,PA,30,True
+2026-11-16,4wk,39005,Ashland County,OH,7,True
+2026-11-16,4wk,36009,Cattaraugus County,NY,29,True
+2026-11-16,4wk,21047,Christian County,KY,32,True
+2026-11-16,4wk,36013,Chautauqua County,NY,35,True
+2026-11-16,4wk,42005,Armstrong County,PA,21,True
+2026-11-16,4wk,39075,Holmes County,OH,33,True
+2026-11-16,4wk,55123,Vernon County,WI,3,True
+2026-11-16,4wk,18065,Henry County,IN,18,True
+2026-11-16,4wk,29229,Wright County,MO,39,True
+2026-11-16,4wk,21219,Todd County,KY,36,True
+2026-11-16,4wk,36057,Montgomery County,NY,40,True
+2026-11-16,4wk,42067,Juniata County,PA,51,False
+2026-11-16,4wk,42107,Schuylkill County,PA,42,True
+2026-11-16,4wk,55049,Iowa County,WI,2,True
+2026-11-16,4wk,39161,Van Wert County,OH,49,True
+2026-11-16,4wk,36045,Jefferson County,NY,62,False
+2026-11-16,4wk,18137,Ripley County,IN,44,True
+2026-11-16,4wk,39107,Mercer County,OH,60,False
+2026-11-16,4wk,42093,Montour County,PA,69,False
+2026-11-16,4wk,36069,Ontario County,NY,53,False
+2026-11-16,4wk,36003,Allegany County,NY,57,False
+2026-11-16,4wk,55011,Buffalo County,WI,58,False
+2026-11-16,4wk,36043,Herkimer County,NY,61,False
+2026-11-16,4wk,39003,Allen County,OH,117,False
+2026-11-16,4wk,18019,Clark County,IN,63,False
+2026-11-16,4wk,36123,Yates County,NY,52,False
+2026-11-16,4wk,18077,Jefferson County,IN,80,False
+2026-11-16,4wk,36097,Schuyler County,NY,111,False
+2026-11-16,4wk,18183,Whitley County,IN,75,False
+2026-11-16,4wk,26151,Sanilac County,MI,151,False
+2026-11-16,4wk,27035,Crow Wing County,MN,72,False
+2026-11-16,4wk,27169,Winona County,MN,84,False
+2026-11-16,4wk,55073,Marathon County,WI,67,False
+2026-11-16,4wk,27097,Morrison County,MN,71,False
+2026-11-16,4wk,55137,Waushara County,WI,82,False
+2026-11-16,4wk,18169,Wabash County,IN,129,False
+2026-11-16,4wk,42017,Bucks County,PA,223,False
+2026-11-16,4wk,21141,Logan County,KY,98,False
+2026-11-16,4wk,36029,Erie County,NY,178,False
+2026-11-16,4wk,36023,Cortland County,NY,140,False
+2026-11-16,4wk,39079,Jackson County,OH,139,False
+2026-11-16,4wk,39125,Paulding County,OH,114,False
+2026-11-16,4wk,55121,Trempealeau County,WI,79,False
+2026-11-16,4wk,55097,Portage County,WI,115,False
+2026-11-16,4wk,55055,Jefferson County,WI,101,False
+2026-11-16,4wk,39039,Defiance County,OH,141,False
+2026-11-16,4wk,24015,Cecil County,MD,300,False
+2026-11-16,4wk,18095,Madison County,IN,253,False
+2026-11-16,4wk,55119,Taylor County,WI,121,False
+2026-11-16,4wk,39053,Gallia County,OH,180,False
+2026-11-16,4wk,55141,Wood County,WI,128,False
+2026-11-16,4wk,39171,Williams County,OH,185,False
+2026-11-16,4wk,18143,Scott County,IN,166,False
+2026-11-16,4wk,39031,Coshocton County,OH,262,False
+2026-11-16,4wk,18155,Switzerland County,IN,119,False
+2026-11-16,4wk,29225,Webster County,MO,215,False
+2026-11-16,4wk,18045,Fountain County,IN,153,False
+2026-11-16,4wk,55067,Langlade County,WI,398,False
+2026-11-16,4wk,10001,Kent County,DE,352,False
+2026-11-16,4wk,18107,Montgomery County,IN,269,False
+2026-11-16,4wk,17041,Douglas County,IL,165,False
+2026-11-16,4wk,55035,Eau Claire County,WI,212,False
+2026-11-16,4wk,29159,Pettis County,MO,479,False
+2026-11-16,4wk,55129,Washburn County,WI,327,False
+2026-11-16,4wk,18047,Franklin County,IN,210,False
+2026-11-16,4wk,24025,Harford County,MD,432,False
+2026-11-16,4wk,18149,Starke County,IN,257,False
+2026-11-16,4wk,12099,Palm Beach County,FL,324,False
+2026-11-16,4wk,29215,Texas County,MO,425,False
+2026-11-16,4wk,27095,Mille Lacs County,MN,279,False
+2026-11-16,4wk,27123,Ramsey County,MN,221,False
+2026-11-16,4wk,45045,Greenville County,SC,409,False
+2026-11-16,4wk,55135,Waupaca County,WI,296,False
+2026-11-16,4wk,27065,Kanabec County,MN,247,False
+2026-11-16,4wk,27029,Clearwater County,MN,663,False
+2026-11-16,4wk,18175,Washington County,IN,237,False
+2026-11-16,4wk,39111,Monroe County,OH,472,False
+2026-11-16,4wk,55099,Price County,WI,474,False
+2026-11-16,4wk,39137,Putnam County,OH,417,False
+2026-11-16,4wk,55013,Burnett County,WI,463,False
+2026-11-16,4wk,55109,St. Croix County,WI,369,False
+2026-11-16,4wk,55091,Pepin County,WI,516,False
+2026-11-16,4wk,18115,Ohio County,IN,439,False
+2026-11-16,4wk,24037,St. Mary's County,MD,753,False
+2026-11-16,4wk,26025,Calhoun County,MI,640,False
+2026-11-16,4wk,24510,Baltimore City,MD,671,False
+2026-11-16,4wk,26021,Berrien County,MI,747,False
+2026-11-16,4wk,26107,Mecosta County,MI,761,False
+2026-11-16,4wk,24017,Charles County,MD,483,False
+2026-11-16,4wk,27069,Kittson County,MN,957,False
+2026-11-16,4wk,18127,Porter County,IN,534,False
+2026-11-16,4wk,29121,Macon County,MO,711,False
+2026-11-16,4wk,20041,Dickinson County,KS,617,False
+2026-11-16,4wk,29001,Adair County,MO,1168,False
+2026-11-16,4wk,50019,Orleans County,VT,1302,False
+2026-11-16,4wk,21181,Nicholas County,KY,1490,False
+2026-11-16,4wk,17165,Saline County,IL,1368,False
+2026-11-16,4wk,56045,Weston County,WY,1558,False
+2026-11-16,4wk,29111,Lewis County,MO,1729,False
+2026-11-16,4wk,29197,Schuyler County,MO,2054,False
+2026-11-16,4wk,30037,Golden Valley County,MT,3029,False
 2026-11-30,1wk,42035,Clinton County,PA,1,True
 2026-11-30,1wk,39007,Ashtabula County,OH,3,True
 2026-11-30,1wk,42099,Perry County,PA,5,True
@@ -1867,6 +1977,7 @@ target_week_start,horizon,fips,county,state_abbr,rank,in_top50
 2026-11-30,1wk,42027,Centre County,PA,9,True
 2026-11-30,1wk,21011,Bath County,KY,10,True
 2026-11-30,1wk,36099,Seneca County,NY,11,True
+2026-11-30,1wk,36009,Cattaraugus County,NY,16,True
 2026-11-30,1wk,42055,Franklin County,PA,19,True
 2026-11-30,1wk,42119,Union County,PA,23,True
 2026-11-30,1wk,55123,Vernon County,WI,24,True
@@ -1886,16 +1997,18 @@ target_week_start,horizon,fips,county,state_abbr,rank,in_top50
 2026-11-30,1wk,55097,Portage County,WI,83,False
 2026-11-30,1wk,42093,Montour County,PA,87,False
 2026-11-30,1wk,27169,Winona County,MN,88,False
+2026-11-30,1wk,36045,Jefferson County,NY,89,False
+2026-11-30,1wk,36123,Yates County,NY,91,False
 2026-11-30,1wk,27097,Morrison County,MN,92,False
 2026-11-30,1wk,55119,Taylor County,WI,94,False
 2026-11-30,1wk,55141,Wood County,WI,95,False
+2026-11-30,1wk,36043,Herkimer County,NY,109,False
 2026-11-30,1wk,55055,Jefferson County,WI,116,False
 2026-11-30,1wk,18077,Jefferson County,IN,124,False
 2026-11-30,1wk,39039,Defiance County,OH,143,False
 2026-11-30,1wk,18045,Fountain County,IN,150,False
 2026-11-30,1wk,18155,Switzerland County,IN,155,False
 2026-11-30,1wk,55067,Langlade County,WI,179,False
-2026-11-30,1wk,18035,Delaware County,IN,190,False
 2026-11-30,1wk,18175,Washington County,IN,227,False
 2026-11-30,1wk,29225,Webster County,MO,233,False
 2026-11-30,1wk,27095,Mille Lacs County,MN,240,False
@@ -1915,3 +2028,39 @@ target_week_start,horizon,fips,county,state_abbr,rank,in_top50
 2026-11-30,1wk,24017,Charles County,MD,766,False
 2026-11-30,1wk,50019,Orleans County,VT,1593,False
 2026-11-30,1wk,30037,Golden Valley County,MT,2982,False
+2026-12-07,1wk,42081,Lycoming County,PA,1,True
+2026-12-07,1wk,42109,Snyder County,PA,3,True
+2026-12-07,1wk,42085,Mercer County,PA,4,True
+2026-12-07,1wk,42097,Northumberland County,PA,5,True
+2026-12-07,1wk,20139,Osage County,KS,6,True
+2026-12-07,1wk,42075,Lebanon County,PA,9,True
+2026-12-07,1wk,42011,Berks County,PA,19,True
+2026-12-07,1wk,18151,Steuben County,IN,20,True
+2026-12-07,1wk,18039,Elkhart County,IN,21,True
+2026-12-07,1wk,18027,Daviess County,IN,22,True
+2026-12-07,1wk,39131,Pike County,OH,25,True
+2026-12-07,1wk,42005,Armstrong County,PA,30,True
+2026-12-07,1wk,18137,Ripley County,IN,38,True
+2026-12-07,1wk,29229,Wright County,MO,46,True
+2026-12-07,1wk,55137,Waushara County,WI,88,False
+2026-12-07,1wk,18183,Whitley County,IN,90,False
+2026-12-07,1wk,39171,Williams County,OH,110,False
+2026-12-07,1wk,18095,Madison County,IN,115,False
+2026-12-07,1wk,36123,Yates County,NY,120,False
+2026-12-07,1wk,39161,Van Wert County,OH,121,False
+2026-12-07,1wk,55129,Washburn County,WI,128,False
+2026-12-07,1wk,18143,Scott County,IN,134,False
+2026-12-07,1wk,21141,Logan County,KY,153,False
+2026-12-07,1wk,39003,Allen County,OH,154,False
+2026-12-07,1wk,36003,Allegany County,NY,164,False
+2026-12-07,1wk,36057,Montgomery County,NY,230,False
+2026-12-07,1wk,36069,Ontario County,NY,268,False
+2026-12-07,1wk,55013,Burnett County,WI,287,False
+2026-12-07,1wk,29121,Macon County,MO,397,False
+2026-12-07,1wk,36029,Erie County,NY,427,False
+2026-12-07,1wk,39137,Putnam County,OH,503,False
+2026-12-07,1wk,26107,Mecosta County,MI,615,False
+2026-12-07,1wk,56045,Weston County,WY,934,False
+2026-12-07,1wk,27069,Kittson County,MN,959,False
+2026-12-07,1wk,29111,Lewis County,MO,1043,False
+2026-12-07,1wk,17165,Saline County,IL,1264,False
